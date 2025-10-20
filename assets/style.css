@@ -1,0 +1,237 @@
+body{
+    margin: 0;
+}
+*{
+    box-sizing: border-box;
+}
+.header-top{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+
+}
+.header .inner-img img{
+    width: 100px;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+.header .inner-form{
+    width: 20%;
+  
+}
+.header .inner-form form{
+      display: flex;
+    align-items: center;
+
+}
+.header .inner-form form input{
+    width: 80%;
+    height: 30px;
+}
+.header .inner-form .button i{
+    width: 27px;
+    height: 27px;
+    align-content: center;
+    background-color: black;
+    color: white;
+
+}
+.header .inner-form .button{
+    padding: 0;
+    cursor: pointer;
+}
+.header .inner-button{
+    background-color: rgba(0, 0, 0, 0.845);
+    color: white;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+.header .inner-button:hover{
+    background-color: antiquewhite;
+    color: black;
+}
+.header{
+    position: sticky;
+    z-index: 999;
+    top: 0;
+}
+.section-1{
+    background-color: black;
+   
+}
+.section-1 .inner-menu ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+}
+.section-1 .inner-menu li a{
+    text-decoration: none;
+    color: white;
+    padding: 30px 70px;
+    font-size: 24px;
+    display: block;
+    cursor: pointer;
+}
+.section-1 .inner-menu li:hover a{
+    background-color: #FF3399;
+}
+.section-1 .inner-menu li{
+    position: relative;
+
+}
+.section-1 .inner-menu .sub-menu li a{
+    color: black;
+    background-color: transparent;
+    padding: 0;
+    
+
+}
+.section-1 .inner-menu .sub-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    min-width: 200px; 
+    background-color: white;
+    /* display: flex;
+    flex-direction: column; */
+}
+.section-1 .inner-menu li:hover .sub-menu{
+    display: block;
+}
+
+.section-1 .inner-menu .sub-menu a:hover{
+    color: blue;
+}
+
+.section-1 .inner-menu .sub-menu li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.section-1 .inner-menu .sub-menu li i{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    font-size: 10px;
+    border: 1px solid black;
+    margin-right: 15px;
+
+}
+.section-1 .inner-menu .sub-menu li:first-child{
+    text-decoration: underline;
+    margin-bottom: 30px;
+    padding-top: 30px;
+}
+
+.section-2 {
+    padding: 70px 0;
+
+}
+.section-2 .inner-taskbar-wrap{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section-2 .inner-taskbar-wrap .inner-bars{
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+.section-2 .inner-bars i:first-child{
+    color: white;
+    background-color: black;
+}
+.section-2 .inner-bars i{
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    align-content: center;
+    margin-right: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.section-2 .inner-bars form select{
+    width: 50px;
+    height: 50px;
+    width: 250px;
+    font-size: 24px;
+}
+.section-2 .inner-bars form select:last-child{
+    width: 50px;
+}
+.section-2 .button-quantity{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-2 .button-quantity .button-number{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid black;
+    margin-right: 10px;
+    align-content: center;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+.section-2 .button-quantity .button-number:hover{
+    background-color: black;
+    color: white;
+}
+
+.section-3 {
+    padding: 50px 0;
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.section-3 .inner-wrap{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.section-3 .inner-box{
+    flex: 1;
+    overflow: hidden;
+    border-radius: 10px;
+
+}
+.section-3 .inner-img img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    display: block;
+    
+}
+.section-3 .inner-content{
+    text-align: center;
+    padding-top: 30px;
+    background-color: black;
+    color: white;
+}
+.section-3 .inner-name{
+    font-size: 28px;
+}
+.section-3 .inner-feedback{
+    color:yellow;
+    padding: 20px 0;
+}
+.section-3 .inner-price{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+.section-3 .inner-price .inner-old-price{
+    margin-left: 10px;
+    text-decoration: line-through;
+}
